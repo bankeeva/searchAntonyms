@@ -113,7 +113,7 @@ def output_antonyms(ant):
     :param ant: список кортежей (слово, схожесть) с найденными антонимами.
     :return: None
     """
-    print("Слова, которыйе могут подойти:")
+    print("Слова, которые могут подойти:")
     for word, _ in ant:
         clean_word = word.rsplit('_', 1)[0]
         print(clean_word, end=" ")
